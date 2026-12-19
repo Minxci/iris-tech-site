@@ -1,0 +1,37 @@
+/* Iris Tech legal pages (privacy, terms, BAA) */
+
+:root { --font: "Archivo Variable", "Archivo", "Helvetica Neue", Arial, sans-serif; }
+[data-theme="light"] { --paper: #e9ecee; --panel: #f4f5f6; --ink: #1b2126; --steel: #56616b; --rule: #bfc6cc; --accent: #2d5f52; }
+[data-theme="dark"] { --paper: #1a1f23; --panel: #21272c; --ink: #e3e7ea; --steel: #98a2ab; --rule: #39424a; --accent: #82b8a7; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font); font-size: 1.0625rem; background: var(--paper); color: var(--ink); line-height: 1.65; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 2px solid var(--ink); }
+.nav-inner { max-width: 860px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand-name { font-weight: 800; font-stretch: 78%; font-size: 1.3rem; line-height: 1; }
+.brand-name small { display: block; font-weight: 500; font-stretch: 100%; font-size: 0.75rem; color: var(--steel); margin-top: 3px; }
+.nav-actions { display: flex; gap: 14px; align-items: center; }
+.back { color: var(--steel); font-weight: 500; font-size: 0.95rem; text-decoration: none; }
+.back:hover { color: var(--ink); text-decoration: underline; }
+.icon-btn { width: 40px; height: 40px; border-radius: 2px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); display: grid; place-items: center; cursor: pointer; }
+.icon-btn:hover { background: var(--ink); color: var(--paper); }
+.icon-btn svg { width: 20px; height: 20px; }
+[data-theme="dark"] .icon-moon, [data-theme="light"] .icon-sun { display: none; }
+main { max-width: 860px; margin: 0 auto; padding: 64px 24px 80px; }
+h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); font-weight: 850; font-stretch: 72%; line-height: 1; letter-spacing: -0.02em; margin-bottom: 10px; }
+.updated { color: var(--steel); font-size: 0.92rem; margin-bottom: 32px; }
+.summary { background: var(--panel); border: 2px solid var(--ink); border-radius: 2px; padding: 18px 22px; margin-bottom: 44px; color: var(--steel); }
+.summary strong { color: var(--ink); }
+h2 { font-size: 1.5rem; font-weight: 800; font-stretch: 78%; margin: 40px 0 10px; padding-top: 18px; border-top: 1px solid var(--rule); }
+p, li { color: var(--steel); max-width: 70ch; }
+p + p, ul + p { margin-top: 12px; }
+ul { margin: 10px 0 0 20px; display: grid; gap: 6px; }
+strong { color: var(--ink); }
+.link { color: var(--accent); font-weight: 600; text-underline-offset: 3px; }
+footer { border-top: 2px solid var(--ink); }
+.foot { max-width: 860px; margin: 0 auto; padding: 28px 24px; display: flex; gap: 18px; flex-wrap: wrap; justify-content: space-between; color: var(--steel); font-size: 0.9rem; }
+.foot nav { display: flex; gap: 18px; flex-wrap: wrap; }
+.foot a { text-decoration: none; }
+.foot a:hover { color: var(--ink); text-decoration: underline; }
